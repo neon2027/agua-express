@@ -1,8 +1,8 @@
 /.phpunit.cache
 /node_modules
-/public/build
+#/public/build
 /public/hot
-/public/storage
+#/public/storage
 /storage/*.key
 /storage/pail
 /vendor
@@ -23,5 +23,5 @@ yarn-error.log
 /.zed
 
 # Project exclude paths
-/storage/app/
-/storage/framework/
+#/storage/app/
+#/storage/framework/
